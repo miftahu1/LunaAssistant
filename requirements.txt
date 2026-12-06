@@ -1,0 +1,7 @@
+PySide6>=6.5
+sounddevice>=0.4.6
+numpy
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+psutil
+kokoro-onnx>=0.5.0

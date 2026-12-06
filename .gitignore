@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Build output
+build/
+dist/
+installer_output/
+*.spec
+
+# Personal data and local state (never commit these)
+.luna/
+config.json
+notes.json
+*.log
+*.part
+*.tmp
+
+# Downloaded voice models (fetched at runtime)
+models/
+*.onnx
+voices-*.bin
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Archives
+*.zip
