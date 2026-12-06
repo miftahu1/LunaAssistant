@@ -13,7 +13,7 @@ import config as C
 check(os.path.isdir(os.path.join(C.APP_DIR, "assets", "sprites")), "dev run: sprites found from source folder")
 sys.frozen = True; sys._MEIPASS = "/fake/bundle"
 importlib.reload(C)
-check(C.APP_DIR == "/fake/bundle" and C.SPRITE_DIR == "/fake/bundle/assets/sprites", "packaged run: uses _MEIPASS")
+check(C.APP_DIR == "/fake/bundle" and C.SPRITE_DIR == os.path.join("/fake/bundle", "assets", "sprites"), "packaged run: uses _MEIPASS")
 del sys.frozen; del sys._MEIPASS
 importlib.reload(C)
 
