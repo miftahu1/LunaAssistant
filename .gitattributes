@@ -1,0 +1,5 @@
+# Keep text files with Unix line endings in the repo, but Windows scripts with CRLF
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.bin binary
